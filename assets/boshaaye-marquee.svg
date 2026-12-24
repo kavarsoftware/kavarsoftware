@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 50" width="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="100%" fill="none">
   <defs>
-    <linearGradient id="edgeFade" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="edgeFade" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#08060A" stop-opacity="1"/>
       <stop offset="10%" stop-color="#08060A" stop-opacity="0"/>
       <stop offset="90%" stop-color="#08060A" stop-opacity="0"/>
       <stop offset="100%" stop-color="#08060A" stop-opacity="1"/>
     </linearGradient>
     <clipPath id="mqClip">
-      <rect x="0" y="0" width="1200" height="50" rx="10"/>
+      <rect x="0" y="0" width="900" height="56" rx="10"/>
     </clipPath>
   </defs>
   <style>
     .track { animation: mqScroll 24s linear infinite; }
     @keyframes mqScroll {
       0% { transform: translateX(0px); }
-      100% { transform: translateX(-1220px); }
+      100% { transform: translateX(-1240px); }
     }
   </style>
   <g clip-path="url(#mqClip)">
-    <rect x="0" y="0" width="1200" height="50" fill="#08060A"/>
-    <line x1="0" y1="1" x2="1200" y2="1" stroke="#EDEDEF" stroke-opacity="0.08"/>
-    <line x1="0" y1="49" x2="1200" y2="49" stroke="#EDEDEF" stroke-opacity="0.08"/>
-    <g class="track" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600" letter-spacing="1.8">
-      <text x="20" y="29" fill="#C7C6CF">
-        FLUTTER &amp; DART <tspan fill="#A855F7">◆</tspan> OFFLINE-FIRST APPS <tspan fill="#28D6DF">◆</tspan> SYSTEM ARCHITECTURE <tspan fill="#A855F7">◆</tspan> SANITY HEADLESS CMS <tspan fill="#28D6DF">◆</tspan> FIREBASE &amp; SUPABASE <tspan fill="#A855F7">◆</tspan> PERFORMANCE &amp; SEO <tspan fill="#28D6DF">◆</tspan>
+    <rect x="0" y="0" width="900" height="56" fill="#08060A"/>
+    <line x1="0" y1="1" x2="900" y2="1" stroke="#EDEDEF" stroke-opacity="0.10"/>
+    <line x1="0" y1="55" x2="900" y2="55" stroke="#EDEDEF" stroke-opacity="0.10"/>
+    <g class="track" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="14" font-weight="600" letter-spacing="1.6">
+      <text x="20" y="33" fill="#D7D7DC">
+        FLUTTER &amp; DART <tspan fill="#A855F7">◆</tspan> OFFLINE-FIRST APPS <tspan fill="#28D6DF">◆</tspan> ARCHITECTURE <tspan fill="#A855F7">◆</tspan> SANITY CMS <tspan fill="#28D6DF">◆</tspan> FIREBASE &amp; SUPABASE <tspan fill="#A855F7">◆</tspan> PERFORMANCE &amp; SEO <tspan fill="#28D6DF">◆</tspan>
       </text>
-      <text x="1240" y="29" fill="#C7C6CF">
-        FLUTTER &amp; DART <tspan fill="#A855F7">◆</tspan> OFFLINE-FIRST APPS <tspan fill="#28D6DF">◆</tspan> SYSTEM ARCHITECTURE <tspan fill="#A855F7">◆</tspan> SANITY HEADLESS CMS <tspan fill="#28D6DF">◆</tspan> FIREBASE &amp; SUPABASE <tspan fill="#A855F7">◆</tspan> PERFORMANCE &amp; SEO <tspan fill="#28D6DF">◆</tspan>
+      <text x="1260" y="33" fill="#D7D7DC">
+        FLUTTER &amp; DART <tspan fill="#A855F7">◆</tspan> OFFLINE-FIRST APPS <tspan fill="#28D6DF">◆</tspan> ARCHITECTURE <tspan fill="#A855F7">◆</tspan> SANITY CMS <tspan fill="#28D6DF">◆</tspan> FIREBASE &amp; SUPABASE <tspan fill="#A855F7">◆</tspan> PERFORMANCE &amp; SEO <tspan fill="#28D6DF">◆</tspan>
       </text>
     </g>
-    <rect x="0" y="0" width="1200" height="50" fill="url(#edgeFade)"/>
+    <rect x="0" y="0" width="900" height="56" fill="url(#edgeFade)"/>
   </g>
 </svg>

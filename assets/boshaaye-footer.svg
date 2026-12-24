@@ -1,41 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="100%" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 235" width="100%" fill="none">
   <defs>
     <radialGradient id="footerGlow" cx="50%" cy="62%" r="55%">
-      <stop offset="0%" stop-color="#73168B" stop-opacity="0.32"/>
-      <stop offset="55%" stop-color="#490F59" stop-opacity="0.12"/>
+      <stop offset="0%" stop-color="#73168B" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#490F59" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#08060A" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="footerWordmark" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#A855F7"/>
       <stop offset="55%" stop-color="#73168B"/>
-      <stop offset="100%" stop-color="#490F59" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#490F59" stop-opacity="0.45"/>
     </linearGradient>
     <clipPath id="footerClip">
-      <rect x="1" y="1" width="1198" height="228" rx="18"/>
+      <rect x="1" y="1" width="898" height="233" rx="18"/>
     </clipPath>
   </defs>
   <style>
-    .f-spin-cw { transform-origin: 600px 115px; animation: spinF 32s linear infinite; }
-    .f-spin-ccw { transform-origin: 600px 115px; animation: spinFCCW 22s linear infinite; }
+    .f-spin-cw { transform-origin: 450px 118px; animation: spinF 32s linear infinite; }
+    .f-spin-ccw { transform-origin: 450px 118px; animation: spinFCCW 22s linear infinite; }
     @keyframes spinF { to { transform: rotate(360deg); } }
     @keyframes spinFCCW { to { transform: rotate(-360deg); } }
   </style>
   <g clip-path="url(#footerClip)">
-    <rect x="0" y="0" width="1200" height="230" fill="#050306"/>
-    <rect x="0" y="0" width="1200" height="230" fill="url(#footerGlow)"/>
+    <rect x="0" y="0" width="900" height="235" fill="#050306"/>
+    <rect x="0" y="0" width="900" height="235" fill="url(#footerGlow)"/>
     <g class="f-spin-cw">
-      <circle cx="600" cy="115" r="160" stroke="#A855F7" stroke-opacity="0.14" stroke-width="1" stroke-dasharray="4 10"/>
+      <circle cx="450" cy="118" r="150" stroke="#A855F7" stroke-opacity="0.16" stroke-width="1.2" stroke-dasharray="4 10"/>
     </g>
     <g class="f-spin-ccw">
-      <circle cx="600" cy="115" r="112" stroke="#28D6DF" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="2 8"/>
+      <circle cx="450" cy="118" r="106" stroke="#28D6DF" stroke-opacity="0.14" stroke-width="1.2" stroke-dasharray="2 8"/>
     </g>
-    <text x="600" y="46" text-anchor="middle" fill="#A855F7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="3.2">READY TO BUILD?</text>
-    <text x="600" y="88" text-anchor="middle" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="-0.8">
+    <text x="450" y="46" text-anchor="middle" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" letter-spacing="2.8">READY TO BUILD?</text>
+    <text x="450" y="88" text-anchor="middle" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="33" font-weight="700" letter-spacing="-0.6">
       Building. Learning. <tspan fill="#A855F7">Engineering.</tspan>
     </text>
-    <rect x="460" y="110" width="280" height="32" rx="16" fill="#110E15" stroke="#A855F7" stroke-opacity="0.4" stroke-width="1"/>
-    <text x="600" y="130" text-anchor="middle" fill="#D7D7DC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" letter-spacing="1.6">GITHUB.COM/KAVARSOFTWARE</text>
-    <text x="600" y="214" text-anchor="middle" fill="url(#footerWordmark)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">KAVAR.</text>
+    <rect x="305" y="108" width="290" height="36" rx="18" fill="#110E15" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="450" y="131" text-anchor="middle" fill="#EDEDEF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="600" letter-spacing="1.4">GITHUB.COM/KAVARSOFTWARE</text>
+    <text x="450" y="218" text-anchor="middle" fill="url(#footerWordmark)" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-2">KAVAR.</text>
   </g>
-  <rect x="1" y="1" width="1198" height="228" rx="18" stroke="#EDEDEF" stroke-opacity="0.10" stroke-width="1"/>
+  <rect x="1" y="1" width="898" height="233" rx="18" stroke="#EDEDEF" stroke-opacity="0.12" stroke-width="1.2"/>
 </svg>

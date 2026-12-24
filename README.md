@@ -71,7 +71,7 @@ I am a **Software Engineer** primarily focused on **Flutter and Dart mobile deve
 <img src="./assets/header-projects.svg" width="100%" alt="03 / Featured Work" />
 </div>
 
-<sub>Production mobile applications and client web platforms. Client projects are private/commercial deliverables without public source repositories.</sub>
+*Production mobile applications and client web platforms. Client projects are private/commercial deliverables without public source repositories.*
 
 <br />
 
@@ -92,16 +92,16 @@ I am a **Software Engineer** primarily focused on **Flutter and Dart mobile deve
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="./assets/play.png" alt="Nwezhakanm on Google Play Store" width="235" /><br />
-<sub><b>Google Play Store</b></sub>
+<img src="./assets/play.png" alt="Nwezhakanm on Google Play Store" width="255" /><br />
+<b>Google Play Store</b>
 </td>
 <td align="center" width="33%">
-<img src="./assets/apple.png" alt="Nwezhakanm on Apple App Store" width="235" /><br />
-<sub><b>Apple App Store</b></sub>
+<img src="./assets/apple.png" alt="Nwezhakanm on Apple App Store" width="255" /><br />
+<b>Apple App Store</b>
 </td>
 <td align="center" width="33%">
-<img src="./assets/gallery.png" alt="Nwezhakanm on Huawei AppGallery" width="235" /><br />
-<sub><b>Huawei AppGallery</b></sub>
+<img src="./assets/gallery.png" alt="Nwezhakanm on Huawei AppGallery" width="255" /><br />
+<b>Huawei AppGallery</b>
 </td>
 </tr>
 </table>
@@ -111,58 +111,58 @@ I am a **Software Engineer** primarily focused on **Flutter and Dart mobile deve
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top">
 
-#### 02 · NexData
-<sub>B2B Technology &amp; Storage</sub><br />
-<a href="https://nexdata.info"><img src="https://img.shields.io/badge/nexdata.info-110E15?style=flat-square&logo=googlechrome&logoColor=28D6DF" alt="NexData Live Site" /></a>
-<img src="https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
+#### 02 · NexData — *B2B Technology &amp; Storage*
 
-<a href="https://nexdata.info"><img src="./assets/nexdata.png" alt="NexData Website" width="235" /></a>
+[![nexdata.info](https://img.shields.io/badge/nexdata.info-110E15?style=flat-square&logo=googlechrome&logoColor=28D6DF)](https://nexdata.info)
+![Sanity](https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F)
 
-<div align="left">
-<sub>
-• Sanity CMS &amp; Excel product pipelines<br />
-• Smart caching, lazy loading &amp; error handling<br />
-• Technical SEO &amp; search visibility
-</sub>
-</div>
+<a href="https://nexdata.info"><img src="./assets/nexdata.png" alt="NexData Website" width="340" /></a>
+
+- Sanity headless CMS &amp; Excel-based product pipelines
+- Smart caching, lazy loading &amp; error handling
+- Technical SEO &amp; search engine visibility
 
 </td>
-<td width="33%" valign="top" align="center">
+<td width="50%" valign="top">
 
-#### 03 · Smart Appliances
-<sub>Business &amp; Product Showcase</sub><br />
-<a href="https://smartappliances21.com"><img src="https://img.shields.io/badge/smartappliances21.com-110E15?style=flat-square&logo=googlechrome&logoColor=34A853" alt="Smart Appliances Live Site" /></a>
-<img src="https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
+#### 03 · Smart Appliances — *Product Showcase*
 
-<a href="https://smartappliances21.com"><img src="./assets/smart.png" alt="Smart Appliances Website" width="235" /></a>
+[![smartappliances21.com](https://img.shields.io/badge/smartappliances21.com-110E15?style=flat-square&logo=googlechrome&logoColor=34A853)](https://smartappliances21.com)
+![Sanity](https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F)
 
-<div align="left">
-<sub>
-• Dynamic product &amp; category management<br />
-• Sanity CMS content workflows<br />
-• Performance optimization &amp; SEO
-</sub>
-</div>
+<a href="https://smartappliances21.com"><img src="./assets/smart.png" alt="Smart Appliances Website" width="340" /></a>
+
+- Dynamic product and category management
+- Sanity CMS content management workflows
+- Performance optimization &amp; search engine visibility
 
 </td>
-<td width="33%" valign="top" align="center">
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-#### 04 · Didam
-<sub>Business &amp; Technology</sub><br />
-<a href="https://didam.net"><img src="https://img.shields.io/badge/didam.net-110E15?style=flat-square&logo=googlechrome&logoColor=A855F7" alt="Didam Live Site" /></a>
-<img src="https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
+#### 04 · Didam — *Business &amp; Technology*
 
-<a href="https://didam.net"><img src="./assets/didam.png" alt="Didam Website" width="235" /></a>
+[![didam.net](https://img.shields.io/badge/didam.net-110E15?style=flat-square&logo=googlechrome&logoColor=A855F7)](https://didam.net)
+![Sanity](https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F)
 
-<div align="left">
-<sub>
-• Requirements gathering &amp; Sanity CMS<br />
-• Caching, lazy loading &amp; error handling<br />
-• Technical SEO &amp; search visibility
-</sub>
-</div>
+<table>
+<tr>
+<td width="45%">
+<a href="https://didam.net"><img src="./assets/didam.png" alt="Didam Website" width="340" /></a>
+</td>
+<td width="55%" valign="middle">
+
+- Client communication &amp; requirements gathering
+- Sanity CMS integration &amp; content management
+- Caching, lazy loading &amp; resilient error handling
+- Technical SEO &amp; search engine visibility
+
+</td>
+</tr>
+</table>
 
 </td>
 </tr>
