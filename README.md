@@ -1,86 +1,176 @@
-# Kavar Zeyad Rashad
+ <div align="center">
+  
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=180&section=header&text=KAVAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Flutter%20Developer&descAlignY=60&descSize=17" width="100%" />
 
-**Software Engineer | Flutter Developer**
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=14B8A6&center=true&vCenter=true&width=650&lines=Building+mobile+applications;Engineering+real-world+software;Exploring+system+design+%26+architecture;Turning+ideas+into+working+products" alt="Typing SVG" />
 
-I build mobile applications and web products with a focus on maintainable architecture, responsive interfaces, offline-first behavior, and reliable API integration.
+</div>
 
-## About
+---
 
-I am studying BSc Software Engineering and Informatics at Salahaddin University (2023–Present). My experience includes Flutter application development, freelance web delivery, and translating requirements and designs into dependable software.
+## ⚡ About Me
 
-I currently work with Cubit and Provider for state management, Dio for HTTP integration, and backend services such as Sanity. My approach combines practical implementation with system design, requirement analysis, testing, and software quality assurance.
+I'm a Software Engineer focused on building practical software products, primarily with **Flutter and Dart**.
 
-## Technology stack
+I enjoy working across the software development lifecycle, from understanding requirements and designing solutions to implementation, testing, and optimization.
 
-| Mobile | Backend integration | Tools | Engineering |
-|---|---|---|---|
-| Flutter, Dart | REST APIs, Dio | Git, GitHub | System Design |
-| Provider, Cubit | BaaS, Sanity | Linux, Command Line | Requirement Analysis, Software Testing, SQA |
+My interests extend beyond writing code into:
 
-## Featured projects
+- 🏗️ Software architecture and system design
+- 📱 Cross-platform mobile development
+- 🔌 API integration and backend-as-a-service
+- ⚡ Performance optimization and offline-first applications
+- 🧪 Software testing and quality assurance
 
-### Nwezhakanm
+---
 
-A published Islamic application for Android, with Quran pages, audio and video content, custom notifications, scheduling, sounds, and permission handling.
+## 🛠️ Technology Stack
 
-- **Role:** Freelance Flutter Developer
-- **Contribution:** Offline-first functionality and background downloading, data hosting and retrieval, notifications, scheduling, and app permissions
-- **Technology:** Flutter, Dart, REST/API integration, background downloads
+<div align="center">
 
-### nexdata.info
+**Mobile Development**
 
-A web project delivered for a client, covering product data management and a headless content setup.
+<img src="https://skillicons.dev/icons?i=flutter,dart" />
 
-- **Role:** Freelance Web Developer
-- **Contribution:** Client requirements, Sanity-based content management, Excel data entry, caching, lazy loading, error handling, SEO, and search webmaster setup
-- **Technology:** Web development, Sanity BaaS
-- **Website:** [nexdata.info](https://nexdata.info)
+**Backend & Integration**
 
-### smartappliances21.com
+<img src="https://skillicons.dev/icons?i=firebase,supabase,sanity" />
 
-A business web project focused on presenting product data efficiently and maintaining a manageable content workflow.
+**Tools & Environment**
 
-- **Role:** Freelance Web Developer
-- **Contribution:** Requirements gathering, content and product data management, performance optimization, SEO, and webmaster tool setup
-- **Technology:** Web development, Sanity BaaS
-- **Website:** [smartappliances21.com](https://smartappliances21.com)
+<img src="https://skillicons.dev/icons?i=git,github,linux,java,vscode" />
 
-### didam.net
+</div>
 
-A client web project delivered with an emphasis on maintainable content management, performance, and search visibility.
+**Engineering Practices**
 
-- **Role:** Freelance Web Developer
-- **Contribution:** Client communication, Sanity headless CMS integration, data management, caching, lazy loading, error handling, SEO, and search indexing setup
-- **Technology:** Web development, Sanity BaaS
-- **Website:** [didam.net](https://didam.net)
+`System Design` · `Requirement Analysis` · `SQA` · `Software Testing` · `API Integration` · `Performance Optimization`
 
-> Public source repositories are not available for the published and freelance projects above, so this profile does not link or claim implementation repositories that cannot be verified.
+---
 
-## Public code
+## 🚀 Featured Projects
+
+### 📱 Nwezhakanm
+
+**Islamic Mobile Application**
+
+A published application featuring Quran content, audio, videos, and prayer-related functionality.
+
+- Flutter mobile application development.
+- Offline-first functionality and background downloads.
+- Quran content hosting and retrieval.
+- Custom notifications, scheduling, and permission handling.
+- Audio and video content management.
+
+`Flutter` `Dart` `Cubit` `Dio` `SQLite` `Background Processing`
+
+**App ID:** `com.hawkdevs.nwezhakanm`
+
+<sub>Available through Google Play, Apple App Store and Huawei AppGallery.</sub>
+
+---
+
+### 🌐 NexData
+
+**B2B Technology & Storage Website**
+
+🔗 [nexdata.info](https://nexdata.info)
+
+- Sanity-powered content management.
+- Product data management and Excel-based data entry.
+- Caching and lazy loading.
+- Error handling and performance optimization.
+- SEO and search engine webmaster integration.
+
+`Web Development` `Sanity CMS` `BaaS` `SEO`
+
+---
+
+### 🏢 Smart Appliances
+
+**Business & Product Showcase Website**
+
+🔗 [smartappliances21.com](https://smartappliances21.com)
+
+- Dynamic product and category management.
+- Sanity headless CMS integration.
+- Content management workflows.
+- Performance optimization and lazy loading.
+- SEO and search visibility.
+
+`Web Development` `Sanity CMS` `BaaS`
+
+---
+
+### 💻 Didam
+
+**Business & Technology Website**
+
+🔗 [didam.net](https://didam.net)
+
+- Client requirements gathering and communication.
+- Headless CMS integration.
+- Dynamic content management.
+- Caching, lazy loading, and error handling.
+- SEO and search engine optimization.
+
+`Web Development` `Sanity CMS` `Performance Optimization`
+
+---
+
+## 🧪 Public Repositories
 
 ### [Service Placement Optimizer](https://github.com/kavarsoftware/optimization)
 
-A Java 17 desktop application that evaluates placements of 12 services across 4 servers using constraints, randomized local search, exact reference checks, and experimental comparisons.
+A Java 17 desktop application for evaluating service placement across multiple servers.
 
-- Structured engine, UI, experiments, CSV output, and charts as separate modules
-- Includes CLI modes, self-tests, and assessment experiments
-- Uses Java, Java Swing, Java2D, and standard-library CSV output
+- Constraint-based placement evaluation.
+- Randomized local search and exact reference checks.
+- Experimental comparisons and CSV output.
+- Modular engine, UI, and experimentation components.
+
+`Java` `Java Swing` `Java2D` `Algorithms`
 
 ### [Flutter State Management Practice](https://github.com/kavarsoftware/learn)
 
-A collection of Flutter exercises covering Cubit and Provider state management patterns, including counters, expense tracking, habits, recipes, and voting examples.
+Flutter exercises exploring different state management approaches.
 
-- **Technology:** Flutter, Dart, Cubit, Provider
-- **Public scope:** Learning and implementation exercises; not presented as production applications
+- Cubit and Provider.
+- Counter and expense tracking.
+- Habit, recipe, and voting examples.
 
-## Current focus
+`Flutter` `Dart` `Cubit` `Provider`
 
-- Building responsive Flutter interfaces from Figma designs
-- REST API integration and robust error handling with Dio
-- Background downloads and offline-first application behavior
-- Practical software testing and maintainable application architecture
+---
 
-## Contact
+## 🎯 Current Focus
 
-- **GitHub:** [github.com/kavarsoftware](https://github.com/kavarsoftware)
-- **Professional locations:** nexdata.info · smartappliances21.com · didam.net
+- 📱 Building maintainable Flutter applications.
+- 🏗️ Learning software architecture and system design.
+- 🔌 Reliable API integration and backend communication.
+- ⚡ Offline-first architecture and performance optimization.
+- 🧪 Professional software testing and quality assurance.
+
+---
+
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavarsoftware&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavarsoftware&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img src="https://streak-stats.demolab.com?user=kavarsoftware&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=100&section=footer" width="100%" />
+
+**Building. Learning. Engineering.**
+
+</div>
