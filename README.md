@@ -126,15 +126,15 @@ Published across **Google Play Store**, **Apple App Store**, and **Huawei AppGal
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="./assets/nwezhakanm-playstore.jpg" alt="Nwezhakanm on Google Play Store" width="100%" /><br />
+<img src="./assets/play.png" alt="Nwezhakanm on Google Play Store" width="100%" /><br />
 <sub><b>Google Play Store</b></sub>
 </td>
 <td align="center" width="33%">
-<img src="./assets/nwezhakanm-appstore.jpg" alt="Nwezhakanm on Apple App Store" width="100%" /><br />
+<img src="./assets/apple.png" alt="Nwezhakanm on Apple App Store" width="100%" /><br />
 <sub><b>Apple App Store</b></sub>
 </td>
 <td align="center" width="33%">
-<img src="./assets/nwezhakanm-appgallery.jpg" alt="Nwezhakanm on Huawei AppGallery" width="100%" /><br />
+<img src="./assets/gallery.png" alt="Nwezhakanm on Huawei AppGallery" width="100%" /><br />
 <sub><b>Huawei AppGallery</b></sub>
 </td>
 </tr>
@@ -153,7 +153,7 @@ Published across **Google Play Store**, **Apple App Store**, and **Huawei AppGal
 [![Website](https://img.shields.io/badge/Live%20Site-nexdata.info-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://nexdata.info)
 ![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
 
-<img src="./assets/nexdata.jpg" alt="NexData Website Screenshot" width="100%" />
+<img src="./assets/nexdata.png" alt="NexData Website Screenshot" width="100%" />
 
 - Sanity headless CMS integration
 - Product data management & Excel-based data entry
@@ -170,7 +170,7 @@ Published across **Google Play Store**, **Apple App Store**, and **Huawei AppGal
 [![Website](https://img.shields.io/badge/Live%20Site-smartappliances21.com-0D9488?style=flat-square&logo=googlechrome&logoColor=white)](https://smartappliances21.com)
 ![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
 
-<img src="./assets/smart-appliances.jpg" alt="Smart Appliances Website Screenshot" width="100%" />
+<img src="./assets/smart.png" alt="Smart Appliances Website Screenshot" width="100%" />
 
 - Dynamic product and category management
 - Sanity CMS integration
