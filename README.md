@@ -225,11 +225,11 @@ University project focused on **university timetable optimization**.
 
 <br /><br />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavarsoftware&bg_color=08060A&color=D7D7DC&line=A855F7&point=28D6DF&area=true&area_color=73168B&hide_border=false&border_color=241D2E" width="95%" alt="Contribution Activity Graph" />
+<img src="https://ghchart.rshah.org/A855F7/kavarsoftware" width="95%" alt="Contribution Activity Graph" />
 
 <br /><br />
 
-<img src="https://github-profile-trophy.vercel.app/?username=kavarsoftware&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+<img src="https://github-trophies.vercel.app/?username=kavarsoftware&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
 
 </div>
 
