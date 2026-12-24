@@ -1,176 +1,319 @@
- <div align="center">
-  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=180&section=header&text=KAVAR&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Software%20Engineer%20%7C%20Flutter%20Developer&descAlignY=60&descSize=17" width="100%" />
+<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=14B8A6&center=true&vCenter=true&width=650&lines=Building+mobile+applications;Engineering+real-world+software;Exploring+system+design+%26+architecture;Turning+ideas+into+working+products" alt="Typing SVG" />
+<!-- Animated Gradient Header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,25:3B0764,55:0E7490,80:0D9488,100:10B981&height=210&section=header&text=KAVAR&fontSize=72&fontColor=FFFFFF&fontAlignY=36&animation=twinkling&desc=Software%20Engineer%20%7C%20Flutter%20Developer&descAlignY=58&descSize=19&descColor=E0F2FE" width="100%" alt="Kavar Header Banner" />
+
+<!-- Animated Typing Subtitle -->
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=850&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+production+Flutter+%26+Dart+applications;Architecting+offline-first+mobile+experiences;Integrating+BaaS%2C+REST+APIs+%26+headless+CMS;Engineering+with+performance%2C+testing+%26+clean+design" alt="Typing SVG" />
+
+<br />
+
+<!-- Subtle Gradient Divider -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=3" width="85%" alt="divider" />
 
 </div>
 
----
+<br />
 
-## ⚡ About Me
+## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt="wave" /> About Me
 
-I'm a Software Engineer focused on building practical software products, primarily with **Flutter and Dart**.
+I am a **Software Engineer** primarily focused on **Flutter and Dart mobile development**, building real-world applications and client-facing web platforms.
 
-I enjoy working across the software development lifecycle, from understanding requirements and designing solutions to implementation, testing, and optimization.
+I work across the software development lifecycle—translating requirements into structured solutions, shipping production apps, and refining reliability through testing and optimization.
 
-My interests extend beyond writing code into:
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- 🏗️ Software architecture and system design
-- 📱 Cross-platform mobile development
-- 🔌 API integration and backend-as-a-service
-- ⚡ Performance optimization and offline-first applications
-- 🧪 Software testing and quality assurance
+### Core Engineering Areas
+- 📱 **Flutter & Dart Development** — responsive, cross-platform mobile UI and state management
+- 🏗️ **Software Architecture & System Design** — structured, maintainable application layers
+- 🔌 **REST API Integration** — HTTP networking, parsing, and resilient error handling
+- ☁️ **BaaS & Headless CMS** — Firebase, Supabase, and Sanity-backed workflows
 
----
+</td>
+<td width="50%" valign="top">
 
-## 🛠️ Technology Stack
+### Quality & Runtime Focus
+- 📴 **Offline-First Applications** — local persistence and reliable offline data access
+- 🔔 **Background Processing & Notifications** — downloads, custom sounds, scheduling, and permissions
+- ⚡ **Performance Optimization** — caching, lazy loading, and responsive rendering
+- 🧪 **Requirement Analysis & Software Testing** — structured evaluation and QA practices
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+</div>
+
+<br />
+
+## ⚡ Tech Ecosystem
 
 <div align="center">
 
-**Mobile Development**
+### Programming Languages
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=flutter,dart" />
+### Mobile Development
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
 
-**Backend & Integration**
+### Backend & Headless CMS
+![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111827)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=111827)
 
-<img src="https://skillicons.dev/icons?i=firebase,supabase,sanity" />
+### Development Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-6D28D9?style=for-the-badge&logoColor=white)
 
-**Tools & Environment**
+### Operating Systems
+![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logoColor=white)
+![Omarchy](https://img.shields.io/badge/Omarchy-0F172A?style=for-the-badge&logoColor=22D3EE)
+![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,java,vscode" />
+### Application Distribution
+![Apple App Store](https://img.shields.io/badge/Apple%20App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=34A853)
+![Huawei AppGallery](https://img.shields.io/badge/Huawei%20AppGallery-CF0A2C?style=for-the-badge&logo=huawei&logoColor=white)
 
 </div>
 
-**Engineering Practices**
+<br />
 
-`System Design` · `Requirement Analysis` · `SQA` · `Software Testing` · `API Integration` · `Performance Optimization`
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+</div>
 
----
+<br />
 
 ## 🚀 Featured Projects
 
-### 📱 Nwezhakanm
+<sub>Production mobile applications and client web platforms. Client projects are private/commercial deliverables without public source repositories.</sub>
 
-**Islamic Mobile Application**
+<br />
 
-A published application featuring Quran content, audio, videos, and prayer-related functionality.
+### 01. Nwezhakanm — Islamic Mobile Application
 
-- Flutter mobile application development.
-- Offline-first functionality and background downloads.
-- Quran content hosting and retrieval.
-- Custom notifications, scheduling, and permission handling.
-- Audio and video content management.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=34A853)
+![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)
+![AppGallery](https://img.shields.io/badge/AppGallery-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
 
-`Flutter` `Dart` `Cubit` `Dio` `SQLite` `Background Processing`
+**Package ID:** `com.hawkdevs.nwezhakanm`
 
-**App ID:** `com.hawkdevs.nwezhakanm`
+Published across **Google Play Store**, **Apple App Store**, and **Huawei AppGallery**.
 
-<sub>Available through Google Play, Apple App Store and Huawei AppGallery.</sub>
+- Flutter mobile application development across Android, iOS, and Huawei devices
+- Quran content, audio, and video integration
+- Offline-first functionality with background downloading
+- Data hosting and retrieval with error handling
+- Custom notification sounds, notification scheduling, and permission handling
 
----
+<div align="center">
+<table>
+<tr>
+<td align="center" width="33%">
+<img src="./assets/nwezhakanm-playstore.jpg" alt="Nwezhakanm on Google Play Store" width="100%" /><br />
+<sub><b>Google Play Store</b></sub>
+</td>
+<td align="center" width="33%">
+<img src="./assets/nwezhakanm-appstore.jpg" alt="Nwezhakanm on Apple App Store" width="100%" /><br />
+<sub><b>Apple App Store</b></sub>
+</td>
+<td align="center" width="33%">
+<img src="./assets/nwezhakanm-appgallery.jpg" alt="Nwezhakanm on Huawei AppGallery" width="100%" /><br />
+<sub><b>Huawei AppGallery</b></sub>
+</td>
+</tr>
+</table>
+</div>
 
-### 🌐 NexData
+<br />
 
-**B2B Technology & Storage Website**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🔗 [nexdata.info](https://nexdata.info)
+### 02. NexData
+**B2B Technology & Storage Product Showcase**
 
-- Sanity-powered content management.
-- Product data management and Excel-based data entry.
-- Caching and lazy loading.
-- Error handling and performance optimization.
-- SEO and search engine webmaster integration.
+[![Website](https://img.shields.io/badge/Live%20Site-nexdata.info-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://nexdata.info)
+![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
 
-`Web Development` `Sanity CMS` `BaaS` `SEO`
+<img src="./assets/nexdata.jpg" alt="NexData Website Screenshot" width="100%" />
 
----
+- Sanity headless CMS integration
+- Product data management & Excel-based data entry
+- Caching and lazy loading
+- Error handling
+- SEO and search engine visibility
 
-### 🏢 Smart Appliances
+</td>
+<td width="50%" valign="top">
 
+### 03. Smart Appliances
 **Business & Product Showcase Website**
 
-🔗 [smartappliances21.com](https://smartappliances21.com)
+[![Website](https://img.shields.io/badge/Live%20Site-smartappliances21.com-0D9488?style=flat-square&logo=googlechrome&logoColor=white)](https://smartappliances21.com)
+![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
 
-- Dynamic product and category management.
-- Sanity headless CMS integration.
-- Content management workflows.
-- Performance optimization and lazy loading.
-- SEO and search visibility.
+<img src="./assets/smart-appliances.jpg" alt="Smart Appliances Website Screenshot" width="100%" />
 
-`Web Development` `Sanity CMS` `BaaS`
+- Dynamic product and category management
+- Sanity CMS integration
+- Content management workflows
+- Performance optimization
+- SEO and search engine visibility
 
----
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
-### 💻 Didam
-
+### 04. Didam
 **Business & Technology Website**
 
-🔗 [didam.net](https://didam.net)
+[![Website](https://img.shields.io/badge/Live%20Site-didam.net-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://didam.net)
+![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
 
-- Client requirements gathering and communication.
-- Headless CMS integration.
-- Dynamic content management.
-- Caching, lazy loading, and error handling.
-- SEO and search engine optimization.
+<table width="100%">
+<tr>
+<td width="55%">
+<img src="./assets/didam.jpg" alt="Didam Website Screenshot" width="100%" />
+</td>
+<td width="45%" valign="middle">
 
-`Web Development` `Sanity CMS` `Performance Optimization`
+- Client communication & requirements gathering
+- Sanity CMS integration & content management
+- Caching and lazy loading
+- Error handling
+- SEO and search engine visibility
 
----
+</td>
+</tr>
+</table>
 
-## 🧪 Public Repositories
+</td>
+</tr>
+</table>
 
-### [Service Placement Optimizer](https://github.com/kavarsoftware/optimization)
+<br />
 
-A Java 17 desktop application for evaluating service placement across multiple servers.
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+</div>
 
-- Constraint-based placement evaluation.
-- Randomized local search and exact reference checks.
-- Experimental comparisons and CSV output.
-- Modular engine, UI, and experimentation components.
+<br />
 
-`Java` `Java Swing` `Java2D` `Algorithms`
+## 📂 Public GitHub Repositories
 
-### [Flutter State Management Practice](https://github.com/kavarsoftware/learn)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Flutter exercises exploring different state management approaches.
+### [`learn`](https://github.com/kavarsoftware/learn)
 
-- Cubit and Provider.
-- Counter and expense tracking.
-- Habit, recipe, and voting examples.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-`Flutter` `Dart` `Cubit` `Provider`
+Personal **Flutter & Dart** learning and implementation repository—code written hands-on rather than copied tutorials.
 
----
+- State management with **Provider** and **Cubit**
+- Counter applications
+- Expense tracking
+- Habit management
+- Recipes
+- Voting examples
 
-## 🎯 Current Focus
+[![Explore Repo](https://img.shields.io/badge/View%20Repository-learn-14B8A6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavarsoftware/learn)
 
-- 📱 Building maintainable Flutter applications.
-- 🏗️ Learning software architecture and system design.
-- 🔌 Reliable API integration and backend communication.
-- ⚡ Offline-first architecture and performance optimization.
-- 🧪 Professional software testing and quality assurance.
+</td>
+<td width="50%" valign="top">
 
----
+### [`optimization`](https://github.com/kavarsoftware/optimization)
 
-## 📊 GitHub Activity
+![Java 17](https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Swing](https://img.shields.io/badge/Java%20Swing-0F766E?style=flat-square)
+![Java2D](https://img.shields.io/badge/Java2D-4338CA?style=flat-square)
+
+University project focused on **university timetable optimization**.
+
+- Timetable optimization & constraint-based evaluation
+- Search and optimization algorithms
+- Experimental comparisons
+- Java desktop interface and visualization
+
+[![Explore Repo](https://img.shields.io/badge/View%20Repository-optimization-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavarsoftware/optimization)
+
+</td>
+</tr>
+</table>
+
+<br />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+</div>
+
+<br />
+
+## 🎯 Current Engineering Interests
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kavarsoftware&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavarsoftware&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://streak-stats.demolab.com?user=kavarsoftware&theme=tokyonight&hide_border=true" />
+![Flutter Development](https://img.shields.io/badge/Flutter%20Development-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Software Architecture](https://img.shields.io/badge/Software%20Architecture-6D28D9?style=for-the-badge&logoColor=white)
+![System Design](https://img.shields.io/badge/System%20Design-0E7490?style=for-the-badge&logoColor=white)
+![Performance Engineering](https://img.shields.io/badge/Performance%20Engineering-0D9488?style=for-the-badge&logoColor=white)
+![Software Testing](https://img.shields.io/badge/Software%20Testing-2563EB?style=for-the-badge&logoColor=white)
+![Scalable Software Systems](https://img.shields.io/badge/Scalable%20Software%20Systems-059669?style=for-the-badge&logoColor=white)
 
 </div>
 
----
+<br />
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+</div>
+
+<br />
+
+## 📊 GitHub Statistics & Activity
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0D9488&height=100&section=footer" width="100%" />
+<!-- Profile Stats & Top Languages (No Streaks) -->
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kavarsoftware&show_icons=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0&icon_color=8B5CF6&rank_icon=github" alt="Kavar GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavarsoftware&layout=compact&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0" alt="Most Used Languages" />
 
-**Building. Learning. Engineering.**
+<br /><br />
 
+<!-- Contribution Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavarsoftware&bg_color=0B1020&color=22D3EE&line=8B5CF6&point=10B981&area=true&area_color=0E7490&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+
+<br /><br />
+
+<!-- GitHub Achievement Trophies -->
+<img src="https://github-profile-trophy.vercel.app/?username=kavarsoftware&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+
+</div>
+
+<br />
+
+<!-- Animated Gradient Footer -->
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,25:3B0764,55:0E7490,80:0D9488,100:10B981&height=115&section=footer&text=Building.%20Learning.%20Engineering.&fontSize=20&fontColor=E0F2FE&fontAlignY=72&animation=fadeIn" width="100%" alt="Kavar Footer" />
 </div>
