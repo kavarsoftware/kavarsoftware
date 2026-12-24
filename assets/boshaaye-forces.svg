@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 368" width="100%" fill="none">
+  <style>
+    @keyframes spinCW { to { transform: rotate(360deg); } }
+    @keyframes spinCCW { to { transform: rotate(-360deg); } }
+    @keyframes pulseGlyph {
+      0% { opacity: 0.75; transform: scale(0.55); }
+      100% { opacity: 0; transform: scale(1.45); }
+    }
+    @keyframes twinkleGlyph {
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 1; }
+    }
+  </style>
+  
+  <g>
+    <rect x="0" y="0" width="384" height="174" rx="14" fill="#110E15" stroke="#EDEDEF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="346" cy="38" r="54" fill="#A855F7" fill-opacity="0.06"/>
+    <rect x="22" y="22" width="32" height="22" rx="6" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="38" y="37" text-anchor="middle" fill="#A855F7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">01</text>
+    
+        <g style="transform-origin:346px 38px; animation: spinCW 14s linear infinite;">
+          <circle cx="346" cy="38" r="16" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <circle cx="362" cy="38" r="2.5" fill="#A855F7"/>
+        </g>
+        <circle cx="346" cy="38" r="5" fill="#A855F7" fill-opacity="0.9"/>
+    <text x="22" y="78" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">Flutter &amp; Dart</text>
+    <text x="22" y="106" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Cross-platform mobile UI,</text>
+    <text x="22" y="126" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Provider &amp; Cubit state,</text>
+    <text x="22" y="146" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">responsive app layouts.</text>
+  </g>
+  <g>
+    <rect x="408" y="0" width="384" height="174" rx="14" fill="#110E15" stroke="#EDEDEF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="754" cy="38" r="54" fill="#FFB333" fill-opacity="0.06"/>
+    <rect x="430" y="22" width="32" height="22" rx="6" fill="#FFB333" fill-opacity="0.14" stroke="#FFB333" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="446" y="37" text-anchor="middle" fill="#FFB333" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">02</text>
+    
+        <circle cx="754" cy="38" r="14" stroke="#FFB333" stroke-width="1.2" style="transform-origin:754px 38px; animation: pulseGlyph 2.8s ease-out infinite;"/>
+        <circle cx="754" cy="38" r="14" stroke="#FFB333" stroke-width="1.2" style="transform-origin:754px 38px; animation: pulseGlyph 2.8s ease-out 1.4s infinite;"/>
+        <circle cx="754" cy="38" r="4.5" fill="#FFB333"/>
+    <text x="430" y="78" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">Offline-First Runtime</text>
+    <text x="430" y="106" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Local persistence, audio/video,</text>
+    <text x="430" y="126" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">background downloads, custom</text>
+    <text x="430" y="146" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">notifications &amp; permissions.</text>
+  </g>
+  <g>
+    <rect x="816" y="0" width="384" height="174" rx="14" fill="#110E15" stroke="#EDEDEF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="1162" cy="38" r="54" fill="#FF7163" fill-opacity="0.06"/>
+    <rect x="838" y="22" width="32" height="22" rx="6" fill="#FF7163" fill-opacity="0.14" stroke="#FF7163" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="854" y="37" text-anchor="middle" fill="#FF7163" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">03</text>
+    
+        <g style="transform-origin:1162px 38px; animation: spinCCW 16s linear infinite;">
+          <rect x="1150" y="26" width="24" height="24" rx="4" stroke="#FF7163" stroke-opacity="0.6" stroke-width="1.3"/>
+          <rect x="1155" y="31" width="14" height="14" rx="2" stroke="#FF7163" stroke-width="1.2" transform="rotate(45 1162 38)"/>
+        </g>
+        <circle cx="1162" cy="38" r="2.5" fill="#FF7163"/>
+    <text x="838" y="78" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">System Architecture</text>
+    <text x="838" y="106" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Structured software layers,</text>
+    <text x="838" y="126" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">clean design patterns, and</text>
+    <text x="838" y="146" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">scalable system boundaries.</text>
+  </g>
+  <g>
+    <rect x="0" y="194" width="384" height="174" rx="14" fill="#110E15" stroke="#EDEDEF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="346" cy="232" r="54" fill="#6FE276" fill-opacity="0.06"/>
+    <rect x="22" y="216" width="32" height="22" rx="6" fill="#6FE276" fill-opacity="0.14" stroke="#6FE276" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="38" y="231" text-anchor="middle" fill="#6FE276" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">04</text>
+    
+        <g style="transform-origin:346px 232px; animation: spinCW 18s linear infinite;">
+          <line x1="333" y1="232" x2="359" y2="232" stroke="#6FE276" stroke-opacity="0.45" stroke-width="1.2"/>
+          <line x1="346" y1="219" x2="346" y2="245" stroke="#6FE276" stroke-opacity="0.45" stroke-width="1.2"/>
+          <circle cx="333" cy="232" r="3" fill="#6FE276"/>
+          <circle cx="359" cy="232" r="3" fill="#6FE276"/>
+          <circle cx="346" cy="219" r="3" fill="#6FE276"/>
+          <circle cx="346" cy="245" r="3" fill="#6FE276"/>
+        </g>
+        <circle cx="346" cy="232" r="4" fill="#110E15" stroke="#6FE276" stroke-width="1.5"/>
+    <text x="22" y="272" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">BaaS &amp; Headless CMS</text>
+    <text x="22" y="300" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Firebase, Supabase, REST APIs,</text>
+    <text x="22" y="320" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Sanity CMS workflows &amp;</text>
+    <text x="22" y="340" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Excel-based product pipelines.</text>
+  </g>
+  <g>
+    <rect x="408" y="194" width="384" height="174" rx="14" fill="#110E15" stroke="#EDEDEF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="754" cy="232" r="54" fill="#2CCCEB" fill-opacity="0.06"/>
+    <rect x="430" y="216" width="32" height="22" rx="6" fill="#2CCCEB" fill-opacity="0.14" stroke="#2CCCEB" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="446" y="231" text-anchor="middle" fill="#2CCCEB" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">05</text>
+    
+        <g style="transform-origin:754px 232px; animation: spinCW 11s linear infinite;">
+          <path d="M738 232 A16 16 0 0 1 770 232" stroke="#2CCCEB" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M744 232 A10 10 0 0 0 764 232" stroke="#2CCCEB" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round"/>
+        </g>
+        <circle cx="754" cy="232" r="3" fill="#2CCCEB"/>
+    <text x="430" y="272" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">Performance &amp; SEO</text>
+    <text x="430" y="300" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Smart asset caching, lazy</text>
+    <text x="430" y="320" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">loading, fast rendering &amp;</text>
+    <text x="430" y="340" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">search engine visibility.</text>
+  </g>
+  <g>
+    <rect x="816" y="194" width="384" height="174" rx="14" fill="#110E15" stroke="#EDEDEF" stroke-opacity="0.09" stroke-width="1"/>
+    <circle cx="1162" cy="232" r="54" fill="#C084FC" fill-opacity="0.06"/>
+    <rect x="838" y="216" width="32" height="22" rx="6" fill="#C084FC" fill-opacity="0.14" stroke="#C084FC" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="854" y="231" text-anchor="middle" fill="#C084FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">06</text>
+    
+        <path d="M1162 218 L1165 229 L1176 232 L1165 235 L1162 246 L1159 235 L1148 232 L1159 229 Z" fill="#C084FC" style="animation: twinkleGlyph 2.4s ease-in-out infinite;"/>
+        <circle cx="1150" cy="222" r="2" fill="#C084FC" style="animation: twinkleGlyph 2.4s ease-in-out 0.8s infinite;"/>
+        <circle cx="1174" cy="243" r="1.8" fill="#C084FC" style="animation: twinkleGlyph 2.4s ease-in-out 1.6s infinite;"/>
+    <text x="838" y="272" fill="#EDEDEF" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600" letter-spacing="-0.3">Testing &amp; Reliability</text>
+    <text x="838" y="300" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">Requirement analysis, QA,</text>
+    <text x="838" y="320" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">constraint optimization &amp;</text>
+    <text x="838" y="340" fill="#BDBDC5" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5">resilient error handling.</text>
+  </g>
+</svg>

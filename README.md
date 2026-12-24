@@ -1,224 +1,179 @@
 <div align="center">
 
-<!-- Animated Gradient Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,25:3B0764,55:0E7490,80:0D9488,100:10B981&height=210&section=header&text=KAVAR&fontSize=72&fontColor=FFFFFF&fontAlignY=36&animation=twinkling&desc=Software%20Engineer%20%7C%20Flutter%20Developer&descAlignY=58&descSize=19&descColor=E0F2FE" width="100%" alt="Kavar Header Banner" />
-
-<!-- Animated Typing Subtitle -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=850&color=22D3EE&center=true&vCenter=true&width=720&lines=Building+production+Flutter+%26+Dart+applications;Architecting+offline-first+mobile+experiences;Integrating+BaaS%2C+REST+APIs+%26+headless+CMS;Engineering+with+performance%2C+testing+%26+clean+design" alt="Typing SVG" />
+<!-- Boshaaye-Inspired Animated Void Hero -->
+<img src="./assets/boshaaye-hero.svg" width="100%" alt="Kavar — Software Engineer | Flutter Developer" />
 
 <br />
 
-<!-- Subtle Gradient Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=3" width="85%" alt="divider" />
+<!-- Boshaaye-Inspired Infinite Motion Marquee -->
+<img src="./assets/boshaaye-marquee.svg" width="100%" alt="Flutter, Dart, Offline-First Architecture, Sanity CMS, Firebase, Supabase" />
 
 </div>
 
 <br />
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="26" alt="wave" /> About Me
+<!-- Section 01: Six Forces & Core Engineering -->
+<div align="center">
+<img src="./assets/header-forces.svg" width="100%" alt="01 / Six Forces" />
+</div>
 
-I am a **Software Engineer** primarily focused on **Flutter and Dart mobile development**, building real-world applications and client-facing web platforms.
-
-I work across the software development lifecycle—translating requirements into structured solutions, shipping production apps, and refining reliability through testing and optimization.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Core Engineering Areas
-- 📱 **Flutter & Dart Development** — responsive, cross-platform mobile UI and state management
-- 🏗️ **Software Architecture & System Design** — structured, maintainable application layers
-- 🔌 **REST API Integration** — HTTP networking, parsing, and resilient error handling
-- ☁️ **BaaS & Headless CMS** — Firebase, Supabase, and Sanity-backed workflows
-
-</td>
-<td width="50%" valign="top">
-
-### Quality & Runtime Focus
-- 📴 **Offline-First Applications** — local persistence and reliable offline data access
-- 🔔 **Background Processing & Notifications** — downloads, custom sounds, scheduling, and permissions
-- ⚡ **Performance Optimization** — caching, lazy loading, and responsive rendering
-- 🧪 **Requirement Analysis & Software Testing** — structured evaluation and QA practices
-
-</td>
-</tr>
-</table>
-
-<br />
+I am a **Software Engineer** primarily focused on **Flutter and Dart mobile development**, building production mobile applications and client-facing web platforms—from requirement gathering and architecture to shipping, caching, and optimization.
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+<img src="./assets/boshaaye-forces.svg" width="100%" alt="Six Engineering Forces: Flutter & Dart, Offline-First Runtime, System Architecture, BaaS & Headless CMS, Performance & SEO, Testing & Reliability" />
 </div>
 
 <br />
 
-## ⚡ Tech Ecosystem
+<!-- Section 02: Tech Ecosystem (All Tools with Original Logos) -->
+<div align="center">
+<img src="./assets/header-ecosystem.svg" width="100%" alt="02 / Tech Ecosystem" />
+</div>
 
 <div align="center">
 
-### Programming Languages
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+#### `LANGUAGES & MOBILE`
+![Dart](https://img.shields.io/badge/Dart-110E15?style=for-the-badge&logo=dart&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/Java-110E15?style=for-the-badge&logo=openjdk&logoColor=F59E0B)
+![Python](https://img.shields.io/badge/Python-110E15?style=for-the-badge&logo=python&logoColor=60A5FA)
+![Flutter](https://img.shields.io/badge/Flutter-110E15?style=for-the-badge&logo=flutter&logoColor=38BDF8)
 
-### Mobile Development
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+#### `BACKEND & HEADLESS CMS`
+![Sanity](https://img.shields.io/badge/Sanity-110E15?style=for-the-badge&logo=sanity&logoColor=F03E2F)
+![Firebase](https://img.shields.io/badge/Firebase-110E15?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Supabase](https://img.shields.io/badge/Supabase-110E15?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
 
-### Backend & Headless CMS
-![Sanity](https://img.shields.io/badge/Sanity-F03E2F?style=for-the-badge&logo=sanity&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=111827)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=111827)
+#### `DEVELOPMENT TOOLS`
+![Git](https://img.shields.io/badge/Git-110E15?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-110E15?style=for-the-badge&logo=github&logoColor=EDEDEF)
+![VS Code](https://img.shields.io/badge/VS%20Code-110E15?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDAgMTAwIj48cGF0aCBmaWxsPSIjMUY5Q0YwIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGQ9Ik03MC45MTIgOTkuMzE3YTYuMjIzIDYuMjIzIDAgMCAwIDQuOTYtLjE5bDIwLjU4OS05LjkwN0E2LjI1IDYuMjUgMCAwIDAgMTAwIDgzLjU4N1YxNi40MTNhNi4yNSA2LjI1IDAgMCAwLTMuNTQtNS42MzJMNzUuODc0Ljg3NGE2LjIyNiA2LjIyNiAwIDAgMC03LjEwNCAxLjIxTDI5LjM1NSAzOC4wNCAxMi4xODcgMjUuMDFhNC4xNjIgNC4xNjIgMCAwIDAtNS4zMTguMjM2bC01LjUwNiA1LjAwOWE0LjE2OCA0LjE2OCAwIDAgMC0uMDA0IDYuMTYyTDE2LjI0NyA1MCAxLjM2IDYzLjU4M2E0LjE2OCA0LjE2OCAwIDAgMCAuMDA0IDYuMTYybDUuNTA2IDUuMDFhNC4xNjIgNC4xNjIgMCAwIDAgNS4zMTguMjM2bDE3LjE2OC0xMy4wMzJMNjguNzcgOTcuOTE3YTYuMjE3IDYuMjE3IDAgMCAwIDIuMTQzIDEuNFpNNzUuMDE1IDI3LjMgNDUuMTEgNTBsMjkuOTA2IDIyLjcwMVYyNy4zWiIgY2xpcC1ydWxlPSJldmVub2RkIi8%2BPC9zdmc%2B)
+![Antigravity](https://img.shields.io/badge/Antigravity-110E15?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGRlZnM%2BPGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI%2BPHN0b3Agb2Zmc2V0PSIwJSIgc3RvcC1jb2xvcj0iIzMxODZGRiIvPjxzdG9wIG9mZnNldD0iMzglIiBzdG9wLWNvbG9yPSIjRkM0MTNEIi8%2BPHN0b3Agb2Zmc2V0PSI2OCUiIHN0b3AtY29sb3I9IiNGQkJDMDQiLz48c3RvcCBvZmZzZXQ9IjEwMCUiIHN0b3AtY29sb3I9IiMwMEI5NUMiLz48L2xpbmVhckdyYWRpZW50PjwvZGVmcz48cGF0aCBmaWxsPSJ1cmwoI2cpIiBkPSJNMjEuNzUxIDIyLjYwN2MxLjM0IDEuMDA1IDMuMzUuMzM1IDEuNTA4LTEuNTA4QzE3LjczIDE1Ljc0IDE4LjkwNCAxIDEyLjAzNyAxIDUuMTcgMSA2LjM0MiAxNS43NC44MTUgMjEuMWMtMi4wMSAyLjAwOS4xNjcgMi41MTEgMS41MDcgMS41MDYgNS4xOTItMy41MTcgNC44NTctOS43MTQgOS43MTUtOS43MTQgNC44NTcgMCA0LjUyMiA2LjE5NyA5LjcxNCA5LjcxNXoiLz48L3N2Zz4%3D)
 
-### Development Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-6D28D9?style=for-the-badge&logoColor=white)
+#### `OPERATING SYSTEMS`
+![CachyOS](https://img.shields.io/badge/CachyOS-110E15?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjMDBBQTg4IiBkPSJNNS4zMDEgMi42NDYgMCAxMS43NzFsNS41NDEgOS41ODNoMTEuNDg2bDIuOTA0LTUuMDE3SDguMTAybC0yLjU2LTQuNDI5TDguMDY3IDcuNTRoNi4wNjNsMi44My00Ljg5M1pNMjAuMDU4IDQuMTJhLjc0OC43NDggMCAwIDAgMCAxLjQ5Ni43NDguNzQ4IDAgMCAwIDAtMS40OTZtLTEuOTgzIDQuMzAzYTEuNDUgMS40NSAwIDAgMCAwIDIuOSAxLjQ1IDEuNDUgMCAwIDAgMC0yLjltNC4wMiAzLjk4YTEuOTA0IDEuOTA0IDAgMCAwIDAgMy44MDkgMS45MDQgMS45MDQgMCAwIDAgMC0zLjgxIi8%2BPC9zdmc%2B)
+![Omarchy](https://img.shields.io/badge/Omarchy-110E15?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBmaWxsPSIjOUVDRTZBIiBkPSJNMCAwdjI0aDEyLjh2LTMuMmg4VjMuMmgtMy4ydjEuNmgxLjZ2MTQuNEg0LjhWNC44aDhWMS42aDkuNnYyMC44aC04VjI0SDI0VjBabTEuNiAxLjZoOS42djEuNmgtOHY4SDEuNlptMCAxMS4yaDEuNnY4aDh2MS42SDEuNloiLz48L3N2Zz4%3D)
+![Fedora](https://img.shields.io/badge/Fedora-110E15?style=for-the-badge&logo=fedora&logoColor=51A2DA)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-110E15?style=for-the-badge&logo=ubuntu&logoColor=E95420)
+![Windows](https://img.shields.io/badge/Windows-110E15?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgODggODgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZmlsbD0iIzAwQURFRiIgZD0ibTAgMTIuNDAyIDM1LjY4Ny00Ljg2LjAxNiAzNC40MjMtMzUuNjcuMjAzem0zNS42NyAzMy41MjkuMDI4IDM0LjQ1M0wuMDI4IDc1LjQ4LjAyNiA0NS43em00LjMyNi0zOS4wMjVMODcuMzE0IDB2NDEuNTI3bC00Ny4zMTguMzc2em00Ny4zMjkgMzkuMzQ5LS4wMTEgNDEuMzQtNDcuMzE4LTYuNjc4LS4wNjYtMzQuNzM5eiIvPjwvc3ZnPg%3D%3D)
+![macOS](https://img.shields.io/badge/macOS-110E15?style=for-the-badge&logo=apple&logoColor=EDEDEF)
 
-### Operating Systems
-![CachyOS](https://img.shields.io/badge/CachyOS-00AA88?style=for-the-badge&logoColor=white)
-![Omarchy](https://img.shields.io/badge/Omarchy-0F172A?style=for-the-badge&logoColor=22D3EE)
-![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple&logoColor=white)
-
-### Application Distribution
-![Apple App Store](https://img.shields.io/badge/Apple%20App%20Store-0D96F6?style=for-the-badge&logo=appstore&logoColor=white)
-![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=for-the-badge&logo=googleplay&logoColor=34A853)
-![Huawei AppGallery](https://img.shields.io/badge/Huawei%20AppGallery-CF0A2C?style=for-the-badge&logo=huawei&logoColor=white)
+#### `APPLICATION DISTRIBUTION`
+![Apple App Store](https://img.shields.io/badge/App%20Store-110E15?style=for-the-badge&logo=appstore&logoColor=0D96F6)
+![Google Play](https://img.shields.io/badge/Google%20Play-110E15?style=for-the-badge&logo=googleplay&logoColor=34A853)
+![Huawei AppGallery](https://img.shields.io/badge/AppGallery-110E15?style=for-the-badge&logo=huawei&logoColor=EF4444)
 
 </div>
 
 <br />
 
+<!-- Section 03: Featured Projects (Compact Laptop-Friendly Grid) -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+<img src="./assets/header-projects.svg" width="100%" alt="03 / Featured Work" />
 </div>
-
-<br />
-
-## 🚀 Featured Projects
 
 <sub>Production mobile applications and client web platforms. Client projects are private/commercial deliverables without public source repositories.</sub>
 
 <br />
 
-### 01. Nwezhakanm — Islamic Mobile Application
+### 01 · Nwezhakanm — Islamic Mobile Application
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Google Play](https://img.shields.io/badge/Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=34A853)
-![App Store](https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)
-![AppGallery](https://img.shields.io/badge/AppGallery-CF0A2C?style=flat-square&logo=huawei&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-110E15?style=flat-square&logo=flutter&logoColor=38BDF8)
+![Dart](https://img.shields.io/badge/Dart-110E15?style=flat-square&logo=dart&logoColor=38BDF8)
+![Google Play](https://img.shields.io/badge/Google%20Play-110E15?style=flat-square&logo=googleplay&logoColor=34A853)
+![App Store](https://img.shields.io/badge/App%20Store-110E15?style=flat-square&logo=appstore&logoColor=0D96F6)
+![AppGallery](https://img.shields.io/badge/AppGallery-110E15?style=flat-square&logo=huawei&logoColor=EF4444)
 
-**Package ID:** `com.hawkdevs.nwezhakanm`
+**Package ID:** `com.hawkdevs.nwezhakanm` — Published across **Google Play**, **App Store**, and **Huawei AppGallery**.
 
-Published across **Google Play Store**, **Apple App Store**, and **Huawei AppGallery**.
-
-- Flutter mobile application development across Android, iOS, and Huawei devices
-- Quran content, audio, and video integration
-- Offline-first functionality with background downloading
-- Data hosting and retrieval with error handling
-- Custom notification sounds, notification scheduling, and permission handling
+- Cross-platform Flutter app across Android, iOS, and Huawei with Quran content, audio, and video integration
+- Offline-first storage with background downloading, resilient data retrieval, custom notification sounds, scheduling, and permissions
 
 <div align="center">
 <table>
 <tr>
 <td align="center" width="33%">
-<img src="./assets/play.png" alt="Nwezhakanm on Google Play Store" width="100%" /><br />
+<img src="./assets/play.png" alt="Nwezhakanm on Google Play Store" width="235" /><br />
 <sub><b>Google Play Store</b></sub>
 </td>
 <td align="center" width="33%">
-<img src="./assets/apple.png" alt="Nwezhakanm on Apple App Store" width="100%" /><br />
+<img src="./assets/apple.png" alt="Nwezhakanm on Apple App Store" width="235" /><br />
 <sub><b>Apple App Store</b></sub>
 </td>
 <td align="center" width="33%">
-<img src="./assets/gallery.png" alt="Nwezhakanm on Huawei AppGallery" width="100%" /><br />
+<img src="./assets/gallery.png" alt="Nwezhakanm on Huawei AppGallery" width="235" /><br />
 <sub><b>Huawei AppGallery</b></sub>
 </td>
 </tr>
 </table>
 </div>
 
-<br />
+### 02 – 04 · Client Web Platforms
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top" align="center">
 
-### 02. NexData
-**B2B Technology & Storage Product Showcase**
+#### 02 · NexData
+<sub>B2B Technology &amp; Storage</sub><br />
+<a href="https://nexdata.info"><img src="https://img.shields.io/badge/nexdata.info-110E15?style=flat-square&logo=googlechrome&logoColor=28D6DF" alt="NexData Live Site" /></a>
+<img src="https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
 
-[![Website](https://img.shields.io/badge/Live%20Site-nexdata.info-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://nexdata.info)
-![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
+<a href="https://nexdata.info"><img src="./assets/nexdata.png" alt="NexData Website" width="235" /></a>
 
-<img src="./assets/nexdata.png" alt="NexData Website Screenshot" width="100%" />
-
-- Sanity headless CMS integration
-- Product data management & Excel-based data entry
-- Caching and lazy loading
-- Error handling
-- SEO and search engine visibility
-
-</td>
-<td width="50%" valign="top">
-
-### 03. Smart Appliances
-**Business & Product Showcase Website**
-
-[![Website](https://img.shields.io/badge/Live%20Site-smartappliances21.com-0D9488?style=flat-square&logo=googlechrome&logoColor=white)](https://smartappliances21.com)
-![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
-
-<img src="./assets/smart.png" alt="Smart Appliances Website Screenshot" width="100%" />
-
-- Dynamic product and category management
-- Sanity CMS integration
-- Content management workflows
-- Performance optimization
-- SEO and search engine visibility
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### 04. Didam
-**Business & Technology Website**
-
-[![Website](https://img.shields.io/badge/Live%20Site-didam.net-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://didam.net)
-![Sanity](https://img.shields.io/badge/Sanity%20CMS-F03E2F?style=flat-square&logo=sanity&logoColor=white)
-
-<table width="100%">
-<tr>
-<td width="55%">
-<img src="./assets/didam.png" alt="Didam Website Screenshot" width="100%" />
-</td>
-<td width="45%" valign="middle">
-
-- Client communication & requirements gathering
-- Sanity CMS integration & content management
-- Caching and lazy loading
-- Error handling
-- SEO and search engine visibility
-
-</td>
-</tr>
-</table>
-
-</td>
-</tr>
-</table>
-
-<br />
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+<div align="left">
+<sub>
+• Sanity CMS &amp; Excel product pipelines<br />
+• Smart caching, lazy loading &amp; error handling<br />
+• Technical SEO &amp; search visibility
+</sub>
 </div>
 
+</td>
+<td width="33%" valign="top" align="center">
+
+#### 03 · Smart Appliances
+<sub>Business &amp; Product Showcase</sub><br />
+<a href="https://smartappliances21.com"><img src="https://img.shields.io/badge/smartappliances21.com-110E15?style=flat-square&logo=googlechrome&logoColor=34A853" alt="Smart Appliances Live Site" /></a>
+<img src="https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
+
+<a href="https://smartappliances21.com"><img src="./assets/smart.png" alt="Smart Appliances Website" width="235" /></a>
+
+<div align="left">
+<sub>
+• Dynamic product &amp; category management<br />
+• Sanity CMS content workflows<br />
+• Performance optimization &amp; SEO
+</sub>
+</div>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+#### 04 · Didam
+<sub>Business &amp; Technology</sub><br />
+<a href="https://didam.net"><img src="https://img.shields.io/badge/didam.net-110E15?style=flat-square&logo=googlechrome&logoColor=A855F7" alt="Didam Live Site" /></a>
+<img src="https://img.shields.io/badge/Sanity-110E15?style=flat-square&logo=sanity&logoColor=F03E2F" alt="Sanity CMS" />
+
+<a href="https://didam.net"><img src="./assets/didam.png" alt="Didam Website" width="235" /></a>
+
+<div align="left">
+<sub>
+• Requirements gathering &amp; Sanity CMS<br />
+• Caching, lazy loading &amp; error handling<br />
+• Technical SEO &amp; search visibility
+</sub>
+</div>
+
+</td>
+</tr>
+</table>
+
 <br />
 
-## 📂 Public GitHub Repositories
+<!-- Section 04: Public GitHub Repositories -->
+<div align="center">
+<img src="./assets/header-repos.svg" width="100%" alt="04 / Open Source" />
+</div>
 
 <table>
 <tr>
@@ -226,37 +181,31 @@ Published across **Google Play Store**, **Apple App Store**, and **Huawei AppGal
 
 ### [`learn`](https://github.com/kavarsoftware/learn)
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-110E15?style=flat-square&logo=flutter&logoColor=38BDF8)
+![Dart](https://img.shields.io/badge/Dart-110E15?style=flat-square&logo=dart&logoColor=38BDF8)
 
-Personal **Flutter & Dart** learning and implementation repository—code written hands-on rather than copied tutorials.
+Hands-on **Flutter &amp; Dart** implementation repository—original code written from scratch rather than copied tutorials.
 
 - State management with **Provider** and **Cubit**
-- Counter applications
-- Expense tracking
-- Habit management
-- Recipes
-- Voting examples
+- Counter apps, expense tracking, habit management, recipes, and voting examples
 
-[![Explore Repo](https://img.shields.io/badge/View%20Repository-learn-14B8A6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavarsoftware/learn)
+[![Explore Repo](https://img.shields.io/badge/View%20Repository-learn-73168B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavarsoftware/learn)
 
 </td>
 <td width="50%" valign="top">
 
 ### [`optimization`](https://github.com/kavarsoftware/optimization)
 
-![Java 17](https://img.shields.io/badge/Java%2017-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/Java%20Swing-0F766E?style=flat-square)
-![Java2D](https://img.shields.io/badge/Java2D-4338CA?style=flat-square)
+![Java 17](https://img.shields.io/badge/Java%2017-110E15?style=flat-square&logo=openjdk&logoColor=F59E0B)
+![Java Swing](https://img.shields.io/badge/Java%20Swing-110E15?style=flat-square&logo=openjdk&logoColor=38BDF8)
+![Java2D](https://img.shields.io/badge/Java2D-110E15?style=flat-square&logo=openjdk&logoColor=A855F7)
 
 University project focused on **university timetable optimization**.
 
-- Timetable optimization & constraint-based evaluation
-- Search and optimization algorithms
-- Experimental comparisons
-- Java desktop interface and visualization
+- Constraint-based timetable evaluation, search algorithms, and experimental comparisons
+- Java desktop interface and Java2D schedule visualization
 
-[![Explore Repo](https://img.shields.io/badge/View%20Repository-optimization-6366F1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavarsoftware/optimization)
+[![Explore Repo](https://img.shields.io/badge/View%20Repository-optimization-73168B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kavarsoftware/optimization)
 
 </td>
 </tr>
@@ -264,56 +213,29 @@ University project focused on **university timetable optimization**.
 
 <br />
 
+<!-- Section 05: GitHub Statistics & Activity -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
+<img src="./assets/header-stats.svg" width="100%" alt="05 / Telemetry" />
 </div>
 
-<br />
-
-## 🎯 Current Engineering Interests
-
 <div align="center">
 
-![Flutter Development](https://img.shields.io/badge/Flutter%20Development-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Software Architecture](https://img.shields.io/badge/Software%20Architecture-6D28D9?style=for-the-badge&logoColor=white)
-![System Design](https://img.shields.io/badge/System%20Design-0E7490?style=for-the-badge&logoColor=white)
-![Performance Engineering](https://img.shields.io/badge/Performance%20Engineering-0D9488?style=for-the-badge&logoColor=white)
-![Software Testing](https://img.shields.io/badge/Software%20Testing-2563EB?style=for-the-badge&logoColor=white)
-![Scalable Software Systems](https://img.shields.io/badge/Scalable%20Software%20Systems-059669?style=for-the-badge&logoColor=white)
-
-</div>
-
-<br />
-
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:8B5CF6,35:3B82F6,70:06B6D4,100:10B981&height=2" width="100%" alt="divider" />
-</div>
-
-<br />
-
-## 📊 GitHub Statistics & Activity
-
-<div align="center">
-
-<!-- Profile Stats & Top Languages (No Streaks) -->
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=kavarsoftware&show_icons=true&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0&icon_color=8B5CF6&rank_icon=github" alt="Kavar GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavarsoftware&layout=compact&hide_border=true&bg_color=0B1020&title_color=22D3EE&text_color=E2E8F0" alt="Most Used Languages" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=kavarsoftware&show_icons=true&hide_border=false&border_color=241D2E&bg_color=08060A&title_color=A855F7&text_color=EDEDEF&icon_color=28D6DF&rank_icon=github" alt="Kavar GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kavarsoftware&layout=compact&hide_border=false&border_color=241D2E&bg_color=08060A&title_color=A855F7&text_color=EDEDEF" alt="Most Used Languages" />
 
 <br /><br />
 
-<!-- Contribution Activity Graph -->
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavarsoftware&bg_color=0B1020&color=22D3EE&line=8B5CF6&point=10B981&area=true&area_color=0E7490&hide_border=true" width="95%" alt="Contribution Activity Graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kavarsoftware&bg_color=08060A&color=D7D7DC&line=A855F7&point=28D6DF&area=true&area_color=73168B&hide_border=false&border_color=241D2E" width="95%" alt="Contribution Activity Graph" />
 
 <br /><br />
 
-<!-- GitHub Achievement Trophies -->
 <img src="https://github-profile-trophy.vercel.app/?username=kavarsoftware&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
 
 </div>
 
 <br />
 
-<!-- Animated Gradient Footer -->
+<!-- Boshaaye-Inspired Void Portal Footer -->
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,25:3B0764,55:0E7490,80:0D9488,100:10B981&height=115&section=footer&text=Building.%20Learning.%20Engineering.&fontSize=20&fontColor=E0F2FE&fontAlignY=72&animation=fadeIn" width="100%" alt="Kavar Footer" />
+<img src="./assets/boshaaye-footer.svg" width="100%" alt="Kavar — Building. Learning. Engineering." />
 </div>
